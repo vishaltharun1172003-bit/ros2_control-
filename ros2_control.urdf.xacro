@@ -1,0 +1,246 @@
+<ros2_control name="GazeboSimSystem" type="system">
+  <hardware>
+    <plugin>gz_ros2_control/GazeboSimSystem</plugin>
+  </hardware>
+      
+     <joint name="left_wheel_joint">
+       <command_interface name="position"/>
+       <command_interface name="velocity"/>
+
+       <state_interface name="position"/>
+       <state_interface name="velocity"/>
+       </joint>
+
+     <joint name="right_wheel_joint">
+       <command_interface name="position"/>
+       <command_interface name="velocity"/>
+
+       <state_interface name="position"/>
+       <state_interface name="velocity"/>
+       </joint>
+
+     <joint name="shaft_joint">
+       <command_interface name="position">
+       <param name="min">-1.5708</param>
+       <param name="max">1.5708</param>
+       </command_interface>
+       <command_interface name="velocity"/>
+ 
+       <state_interface name="position"/>
+       <state_interface name="velocity"/>
+       </joint>
+
+      <joint name="l_ls_joint">
+       <command_interface name="position">
+       <param name="min">-0.3</param>
+       <param name="max">0</param>
+       </command_interface>
+       <command_interface name="velocity"/>
+
+       <state_interface name="position"/>
+       <state_interface name="velocity"/>
+       </joint>
+
+     <joint name="left_arm1_joint">
+       <command_interface name="position">
+       <param name="min">0</param>
+       <param name="max">6.2832</param>
+       </command_interface>
+       <command_interface name="velocity"/>
+
+       <state_interface name="position">
+       <param name="initial_value">0.0</param>
+       </state_interface>
+       <state_interface name="velocity"/>
+       </joint>
+
+      <joint name="left_arm2_joint">
+       <command_interface name="position">
+       <param name="min">0</param>
+       <param name="max">3.1416</param>
+       </command_interface>
+       <command_interface name="velocity"/>
+
+       <state_interface name="position">
+       <param name="initial_value">0.0</param>
+       </state_interface>
+       <state_interface name="velocity"/>  
+       </joint>
+
+      <joint name="left_arm3_joint">
+       <command_interface name="position">
+       <param name="min">-1.5708</param>
+       <param name="max">1.5708</param>
+       </command_interface>
+       <command_interface name="velocity"/>
+
+       <state_interface name="position">
+       <param name="initial_value">0.0</param>
+       </state_interface>
+       <state_interface name="velocity"/>
+       </joint>
+      
+      <joint name="left_arm4_joint">
+       <command_interface name="position">
+       <param name="min">-1.5708</param>
+       <param name="max">0</param>
+       </command_interface>
+       <command_interface name="velocity"/>
+
+       <state_interface name="position">
+       <param name="initial_value">0.0</param>
+       </state_interface>
+       <state_interface name="velocity"/>
+       </joint>
+
+      <joint name="left_arm5_joint">
+       <command_interface name="position">
+       <param name="min">-3.1416</param>
+       <param name="max">3.1416</param>
+       </command_interface>
+       <command_interface name="velocity"/>
+
+       <state_interface name="position">
+       <param name="initial_value">0.0</param>
+       </state_interface>
+       <state_interface name="velocity"/>
+       </joint>
+
+      <joint name="left_arm6_joint">
+       <command_interface name="position">
+       <param name="min">-3.1416</param>
+       <param name="max">3.1416</param>
+       </command_interface>
+       <command_interface name="velocity"/>
+
+       <state_interface name="position">
+       <param name="initial_value">0.0</param>
+       </state_interface>
+       <state_interface name="velocity"/>
+       </joint>
+
+      <joint name="left_arm7_joint">
+       <command_interface name="position">
+       <param name="min">0</param>
+       <param name="max">0.4363</param>
+       </command_interface>
+       <command_interface name="velocity"/>
+
+       <state_interface name="position">
+       <param name="initial_value">0.0</param>
+       </state_interface>
+       <state_interface name="velocity"/>
+       </joint>
+      
+      <joint name="r_ls_joint">
+       <command_interface name="position">
+       <param name="min">-0.3</param>
+       <param name="max">0</param>
+       </command_interface>
+       <command_interface name="velocity"/>
+
+       <state_interface name="position">
+       <param name="initial_value">0.0</param>
+       </state_interface>
+       <state_interface name="velocity"/>
+       </joint>
+
+      <joint name="right_arm1_joint">
+       <command_interface name="position">
+       <param name="min">0</param>
+       <param name="max">6.2832</param>
+       </command_interface>
+       <command_interface name="velocity"/>
+
+       <state_interface name="position">
+       <param name="initial_value">0.0</param>
+       </state_interface>
+       <state_interface name="velocity"/>
+       </joint>
+
+      <joint name="right_arm2_joint">
+       <command_interface name="position">
+       <param name="min">-3.1416</param>
+       <param name="max">0</param>
+       </command_interface>
+       <command_interface name="velocity"/>
+
+       <state_interface name="position">
+       <param name="initial_value">0.0</param>
+       </state_interface>
+       <state_interface name="velocity"/>
+       </joint>
+
+      <joint name="right_arm3_joint">
+       <command_interface name="position">
+       <param name="min">-1.5708</param>
+       <param name="max">1.5708</param>
+       </command_interface>
+       <command_interface name="velocity"/>
+
+       <state_interface name="position">
+       <param name="initial_value">0.0</param>
+       </state_interface>
+       <state_interface name="velocity"/>
+       </joint>
+      
+      <joint name="right_arm4_joint">
+       <command_interface name="position">
+       <param name="min">-1.5708</param>
+       <param name="max">0</param>
+       </command_interface>
+       <command_interface name="velocity"/>
+
+       <state_interface name="position">
+       <param name="initial_value">0.0</param>
+       </state_interface>
+       <state_interface name="velocity"/>
+       </joint>
+
+      
+      <joint name="right_arm5_joint">
+       <command_interface name="position"> 
+       <param name="min">-3.1416</param>
+       <param name="max">3.1416</param>
+       </command_interface>
+       <command_interface name="velocity"/>
+
+       <state_interface name="position">
+       <param name="initial_value">0.0</param>
+       </state_interface>
+       <state_interface name="velocity"/>
+       </joint>
+
+      <joint name="right_arm6_joint">
+       <command_interface name="position">
+       <param name="min">-3.1416</param>
+       <param name="max">3.1416</param>
+       </command_interface>
+       <command_interface name="velocity"/>
+
+       <state_interface name="position">
+       <param name="initial_value">0.0</param>
+       </state_interface>
+       <state_interface name="velocity"/>
+       </joint>
+
+      <joint name="right_arm7_joint">
+       <command_interface name="position">
+       <param name="min">-0.4363</param>
+       <param name="max">0</param>
+       </command_interface>
+       <command_interface name="velocity"/>
+
+       <state_interface name="position">
+       <param name="initial_value">0.0</param>
+       </state_interface>
+       <state_interface name="velocity"/>
+       </joint>
+       
+       </ros2_control>
+
+       <gazebo>
+         <plugin filename="libgz_ros2_control-system.so" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+        <parameters>/first_ws/install/half_robot_description/share/half_robot_description/config/gz_controllers.yaml</parameters>
+        </plugin>
+       </gazebo>
